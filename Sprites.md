@@ -23,6 +23,7 @@ Frame consist of:
 - update(timeElapsed) - update's information about sprite based on the time that has passed since last update
 - draw(Window) - draws sprite on window
 - insertFrame(Frame) - adds frame to Sprite
+
 Rest of API for them is pretty self-explainatory so i'll skip it.
 
 ### Difference between Sprite and AnimatedSprite
