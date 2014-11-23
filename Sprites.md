@@ -12,7 +12,7 @@ Static sprites represent objects that will not change (in means of their appeara
 Animated sprites represents objcts which changes their appearance periodically - like an animation. They consist of multiple frames, each representing different state or phase of animation and each has it's own duration.
 
 ### Frame
-Sprite's frame is single image that represents current state/phase of sprite. Static sprite has one frame, animated sprites can have more than one (and usually has).\
+Sprite's frame is single image that represents current state/phase of sprite. Static sprite has one frame, animated sprites can have more than one (and usually has).
 
 Frame consist of:
 - Duration - time that frame can be visible from it's load to the time, when next frame is loaded
