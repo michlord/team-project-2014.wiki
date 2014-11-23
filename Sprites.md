@@ -2,7 +2,7 @@
 
 We have two classes to represent basic graphic object - sprite:
 - Video::Render::Sprite
-- Video::Render::AnimatedSprite (that extends Sprite class)
+- Video::Render::AnimatedSprite (extends Video::Render::Sprite)
 
 ### Static sprites (Video::Render::Sprite)
 Static sprites represent objects that will not change (in means of their appearance). They are 'constant". They consist of single frame.
