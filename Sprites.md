@@ -35,5 +35,12 @@ Rest of API for them is pretty self-explainatory so i'll skip it.
 - insertFrame() - for Sprite it replaces only frame with new one and for AnimatedSprite it adds new frame to list of all frames.
 
 
+### Misuse
+Any misuse is repported to logger to Engine error. All errors will be printed only ONCE (!) per invalid use of given object. Invalid use reported to logger:
+
+- rendering without binded texture
+- rendering with null windowHandle pointer
+- rendering animated sprite with 0 frames inserted
+
 ### Example
 There is an example made and added to CMake to test Sprite and AnimatedSprite classes in real-life environment.
