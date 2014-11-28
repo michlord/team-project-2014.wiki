@@ -42,5 +42,9 @@ Any misuse is repported to logger to Engine error. All errors will be printed on
 - rendering with null windowHandle pointer
 - rendering animated sprite with 0 frames inserted
 
+
+### Animation
+Animation class is container to group all animation sequances (AnimatedSprite objects) for given entity in one place. It allows you to set current sequence, set if it will be repeated after finishing, if it should change to another sequence or if it should execute specific funtion. Animation' example is also provided (see below).
+
 ### Example
-There is an example made and added to CMake to test Sprite and AnimatedSprite classes in real-life environment.
+There is an example made and added to CMake to test Sprite and AnimatedSprite classes in real-life environment. You can find it in **test/examples/sprite/** directory.
