@@ -1,0 +1,1 @@
+For now just look at [examples/input/main.cpp](https://github.com/michlord/team-project-2014/blob/master/test/examples/input/main.cpp).
