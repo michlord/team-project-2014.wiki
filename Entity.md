@@ -39,4 +39,4 @@ Now our game only has to repeatedly call `update()` on our entity. The entity st
 
     Entity::MessageDispatcher::registerMessage(id-of-sender, id-of-receiver, CharacterEntity::Message::WalkRight, send-delay-time, additional-data);
 
-It will be delivered to the entity after send-delay-time passes.
+It will be delivered to the entity after `send-delay-time` passes.
