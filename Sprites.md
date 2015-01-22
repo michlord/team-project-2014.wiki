@@ -41,6 +41,7 @@ Any misuse is repported to logger to Engine error. All errors will be printed on
 - rendering without binded texture
 - rendering with null windowHandle pointer
 - rendering animated sprite with 0 frames inserted
+- use at least once update() on Sprite to set it up.
 
 
 ### Animation
